@@ -22,8 +22,8 @@ exists instead of the code they imagine.
   nothing is uploaded.
 - **[cv](https://github.com/gorkadev/cv)** — my résumé as a repo. One A4 page,
   exported to PDF with headless Chrome, and the build fails if it overflows.
-- **numa** — describe your game and an AI agent builds it, in 2D or 3D, in your
-  browser. Coming soon.
+- **[numa](https://github.com/gorkadev/numa)** — describe your game and an AI
+  agent builds it, in 2D or 3D, in your browser. Coming soon.
 
 #### Mostly working with
 
