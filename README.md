@@ -10,11 +10,6 @@ exists instead of the code they imagine.
 
 #### What I'm building
 
-**Right now: [numa](https://github.com/gorkadev/numa)** — describe your game and
-an AI agent builds it: a 2D or 3D game running in your browser, with a chat
-beside it to keep changing it. It's where most of my time has gone these last
-few weeks. Next.js, three.js, and Trigger.dev for the agent runs.
-
 - **[flight-deck](https://github.com/gorkadev/flight-deck)** — mods for Claude
   Code, right above the prompt: a crew of pixel-art pets that react to your
   session, and the git branch you are on.
@@ -27,6 +22,8 @@ few weeks. Next.js, three.js, and Trigger.dev for the agent runs.
   nothing is uploaded.
 - **[cv](https://github.com/gorkadev/cv)** — my résumé as a repo. One A4 page,
   exported to PDF with headless Chrome, and the build fails if it overflows.
+- **numa** — describe your game and an AI agent builds it, in 2D or 3D, in your
+  browser. Coming soon.
 
 #### Mostly working with
 
